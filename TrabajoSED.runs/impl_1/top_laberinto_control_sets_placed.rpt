@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Thu Dec  3 11:07:30 2026
+| Date         : Thu Dec  3 12:43:41 2026
 | Host         : LAPTOP-D1RR246S running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file top_laberinto_control_sets_placed.rpt
 | Design       : top_laberinto
@@ -27,7 +27,7 @@ Table of Contents
 |    Minimum number of control sets                        |     9 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |    35 |
+| Unused register locations in slices containing registers |    37 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -46,8 +46,8 @@ Table of Contents
 | >= 8 to < 10       |     0 |
 | >= 10 to < 12      |     0 |
 | >= 12 to < 14      |     0 |
-| >= 14 to < 16      |     2 |
-| >= 16              |     5 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     6 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -60,10 +60,10 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |               2 |            1 |
 | No           | No                    | Yes                    |               0 |            0 |
-| No           | Yes                   | No                     |             128 |           42 |
+| No           | Yes                   | No                     |             112 |           34 |
 | Yes          | No                    | No                     |               0 |            0 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |              35 |           12 |
+| Yes          | Yes                   | No                     |              41 |           13 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -74,14 +74,14 @@ Table of Contents
 |     Clock Signal     |    Enable Signal    |          Set/Reset Signal          | Slice Load Count | Bel Load Count | Bels / Slice |
 +----------------------+---------------------+------------------------------------+------------------+----------------+--------------+
 |  CLK100MHZ_IBUF_BUFG |                     |                                    |                1 |              2 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_presc_1khz/E[0]   | u_debo_btnc/s_cuenta[4]_i_1_n_0    |                2 |              5 |         2.50 |
-|  CLK100MHZ_IBUF_BUFG | u_servo_x/s_ancho_0 | u_sync_reset/SR[0]                 |                5 |             15 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG | u_presc_1khz/E[0]   | u_debo_btnc/s_cuenta[4]_i_1_n_0    |                1 |              5 |         5.00 |
 |  CLK100MHZ_IBUF_BUFG | u_servo_y/s_ancho   | u_sync_reset/SR[0]                 |                5 |             15 |         3.00 |
 |  CLK100MHZ_IBUF_BUFG |                     | u_presc_1khz/clear                 |                5 |             17 |         3.40 |
 |  CLK100MHZ_IBUF_BUFG |                     | u_servo_x/s_cuenta[0]_i_1__0_n_0   |                6 |             21 |         3.50 |
 |  CLK100MHZ_IBUF_BUFG |                     | u_servo_y/s_cuenta[0]_i_1__1_n_0   |                6 |             21 |         3.50 |
+|  CLK100MHZ_IBUF_BUFG | u_servo_x/s_ancho_0 | u_sync_reset/SR[0]                 |                7 |             21 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG |                     | u_sync_reset/SR[0]                 |               10 |             26 |         2.60 |
 |  CLK100MHZ_IBUF_BUFG |                     | u_presc_1hz/s_cuenta[0]_i_1__2_n_0 |                7 |             27 |         3.86 |
-|  CLK100MHZ_IBUF_BUFG |                     | u_sync_reset/SR[0]                 |               18 |             42 |         2.33 |
 +----------------------+---------------------+------------------------------------+------------------+----------------+--------------+
 
 

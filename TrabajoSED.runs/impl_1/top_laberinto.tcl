@@ -106,6 +106,7 @@ set ACTIVE_STEP write_bitstream
 set rc [catch {
   create_msg_db write_bitstream.pb
   set_param chipscope.maxJobs 2
+  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 4  }
   open_checkpoint top_laberinto_routed.dcp
   set_property webtalk.parent_dir C:/Users/gonch/OneDrive/Documentos/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.cache/wt [current_project]

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date             : Thu Dec  3 11:08:08 2026
+| Date             : Thu Dec  3 12:44:20 2026
 | Host             : LAPTOP-D1RR246S running 64-bit major release  (build 9200)
 | Command          : report_power -file top_laberinto_power_routed.rpt -pb top_laberinto_power_summary_routed.pb -rpx top_laberinto_power_routed.rpx
 | Design           : top_laberinto
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.102        |
+| Total On-Chip Power (W)  | 0.103        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.005        |
+| Dynamic (W)              | 0.006        |
 | Device Static (W)        | 0.097        |
 | Effective TJA (C/W)      | 4.6          |
 | Max Ambient (C)          | 84.5         |
@@ -53,15 +53,16 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.001 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |      358 |       --- |             --- |
-|   LUT as Logic |    <0.001 |       90 |     63400 |            0.14 |
-|   CARRY4       |    <0.001 |       52 |     15850 |            0.33 |
-|   Register     |    <0.001 |      165 |    126800 |            0.13 |
-|   Others       |     0.000 |       30 |       --- |             --- |
-| Signals        |    <0.001 |      293 |       --- |             --- |
-| I/O            |     0.002 |       24 |       210 |           11.43 |
+| Slice Logic    |    <0.001 |      315 |       --- |             --- |
+|   LUT as Logic |    <0.001 |       72 |     63400 |            0.11 |
+|   CARRY4       |    <0.001 |       41 |     15850 |            0.26 |
+|   Register     |    <0.001 |      155 |    126800 |            0.12 |
+|   Others       |     0.000 |       23 |       --- |             --- |
+| Signals        |    <0.001 |      272 |       --- |             --- |
+| DSPs           |    <0.001 |        1 |       240 |            0.42 |
+| I/O            |     0.003 |       24 |       210 |           11.43 |
 | Static Power   |     0.097 |          |           |                 |
-| Total          |     0.102 |          |           |                 |
+| Total          |     0.103 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -140,7 +141,8 @@ Table of Contents
 +---------------+-----------+
 | Name          | Power (W) |
 +---------------+-----------+
-| top_laberinto |     0.005 |
+| top_laberinto |     0.006 |
+|   u_servo_x   |     0.001 |
 +---------------+-----------+
 
 
