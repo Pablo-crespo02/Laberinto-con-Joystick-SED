@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../TrabajoSED.srcs/sources_1/new/acond_eje.vhd" \
+"../../../../TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd" \
+"../../../../TrabajoSED.srcs/sources_1/new/joystick.vhd" \
+"../../../../TrabajoSED.srcs/sim_1/new/joystick_tb.vhd" \
+
+# Do not sort compile order
+nosort
