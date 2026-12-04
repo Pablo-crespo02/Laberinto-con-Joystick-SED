@@ -3,22 +3,22 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Thu Dec  3 11:12:18 2026
-# Process ID: 4556
-# Current directory: C:/Users/gonch/OneDrive/Documentos/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1
-# Command line: vivado.exe -log top_laberinto.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_laberinto.tcl -notrace
-# Log file: C:/Users/gonch/OneDrive/Documentos/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1/top_laberinto.vdi
-# Journal file: C:/Users/gonch/OneDrive/Documentos/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1\vivado.jou
-# Running On        :LAPTOP-D1RR246S
+# Start of session at: Fri Dec  4 12:09:42 2026
+# Process ID: 26172
+# Current directory: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1
+# Command line: vivado.exe -log top_test_joystick.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_test_joystick.tcl -notrace
+# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1/top_test_joystick.vdi
+# Journal file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1\vivado.jou
+# Running On        :DESKTOP-7QV5R7V
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26300
-# Processor Detail  :Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz
-# CPU Frequency     :2304 MHz
+# Processor Detail  :Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+# CPU Frequency     :1498 MHz
 # CPU Physical cores:4
 # CPU Logical cores :8
-# Host memory       :16968 MB
+# Host memory       :16935 MB
 # Swap memory       :9126 MB
-# Total Virtual     :26095 MB
-# Available Virtual :9775 MB
+# Total Virtual     :26062 MB
+# Available Virtual :10907 MB
 #-----------------------------------------------------------
-source top_laberinto.tcl -notrace
+source top_test_joystick.tcl -notrace

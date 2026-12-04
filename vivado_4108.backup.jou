@@ -1,0 +1,57 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Dec  3 12:52:14 2026
+# Process ID: 4108
+# Current directory: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10616 C:\Users\javie\Documents\GitHub\Laberinto-con-Joystick-SED\TrabajoSED.xpr
+# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/vivado.log
+# Journal file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED\vivado.jou
+# Running On        :DESKTOP-7QV5R7V
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+# CPU Frequency     :1498 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :16935 MB
+# Swap memory       :9126 MB
+# Total Virtual     :26062 MB
+# Available Virtual :9927 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.xpr
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sim_1/new/acond_eje_tb.vhd
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top acond_eje_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source acond_eje_tb.tcl
+add_files -norecurse {C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/joystick.vhd}
+close_sim
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sim_1/new/joystick_xadc_estimulo.txt
+add_files -fileset sim_1 -norecurse C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sim_1/new/joystick_tb.vhd
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top joystick_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source joystick_tb.tcl
+close_sim
