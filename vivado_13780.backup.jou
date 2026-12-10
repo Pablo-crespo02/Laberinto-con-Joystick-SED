@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Dec  3 11:34:02 2026
+# Process ID: 13780
+# Current directory: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent28348 C:\Users\javie\Documents\GitHub\Laberinto-con-Joystick-SED\TrabajoSED.xpr
+# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/vivado.log
+# Journal file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED\vivado.jou
+# Running On        :DESKTOP-7QV5R7V
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+# CPU Frequency     :1498 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :16935 MB
+# Swap memory       :9126 MB
+# Total Virtual     :26062 MB
+# Available Virtual :13447 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.xpr

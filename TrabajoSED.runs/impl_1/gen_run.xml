@@ -1,92 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1796298174">
-  <File Type="ROUTE-PWR" Name="top_laberinto_power_routed.rpt"/>
-  <File Type="PA-TCL" Name="top_laberinto.tcl"/>
-  <File Type="ROUTE-PWR-SUM" Name="top_laberinto_power_summary_routed.pb"/>
-  <File Type="REPORTS-TCL" Name="top_laberinto_reports.tcl"/>
-  <File Type="OPT-RQA-PB" Name="top_laberinto_rqa_opted.pb"/>
-  <File Type="BITSTR-MMI" Name="top_laberinto.mmi"/>
-  <File Type="OPT-METHODOLOGY-DRC" Name="top_laberinto_methodology_drc_opted.rpt"/>
-  <File Type="INIT-TIMING" Name="top_laberinto_timing_summary_init.rpt"/>
-  <File Type="OPT-TIMING" Name="top_laberinto_timing_summary_opted.rpt"/>
-  <File Type="OPT-DCP" Name="top_laberinto_opt.dcp"/>
-  <File Type="OPT-DRC" Name="top_laberinto_drc_opted.rpt"/>
-  <File Type="OPT-HWDEF" Name="top_laberinto.hwdef"/>
-  <File Type="PWROPT-DCP" Name="top_laberinto_pwropt.dcp"/>
-  <File Type="PWROPT-DRC" Name="top_laberinto_drc_pwropted.rpt"/>
-  <File Type="PWROPT-TIMING" Name="top_laberinto_timing_summary_pwropted.rpt"/>
-  <File Type="PLACE-DCP" Name="top_laberinto_placed.dcp"/>
-  <File Type="PLACE-IO" Name="top_laberinto_io_placed.rpt"/>
-  <File Type="PLACE-CLK" Name="top_laberinto_clock_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL" Name="top_laberinto_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL-PB" Name="top_laberinto_utilization_placed.pb"/>
-  <File Type="PLACE-CTRL" Name="top_laberinto_control_sets_placed.rpt"/>
-  <File Type="PLACE-SIMILARITY" Name="top_laberinto_incremental_reuse_placed.rpt"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="top_laberinto_incremental_reuse_pre_placed.rpt"/>
-  <File Type="BG-BIN" Name="top_laberinto.bin"/>
-  <File Type="PLACE-TIMING" Name="top_laberinto_timing_summary_placed.rpt"/>
-  <File Type="ROUTE-PWR-RPX" Name="top_laberinto_power_routed.rpx"/>
-  <File Type="PLACE-RQA-PB" Name="top_laberinto_rqa_placed.pb"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="top_laberinto_postplace_pwropt.dcp"/>
-  <File Type="BITSTR-MSK" Name="top_laberinto.msk"/>
-  <File Type="POSTPLACE-PWROPT-TIMING" Name="top_laberinto_timing_summary_postplace_pwropted.rpt"/>
-  <File Type="PHYSOPT-DCP" Name="top_laberinto_physopt.dcp"/>
-  <File Type="PHYSOPT-DRC" Name="top_laberinto_drc_physopted.rpt"/>
-  <File Type="BITSTR-RBT" Name="top_laberinto.rbt"/>
-  <File Type="PHYSOPT-TIMING" Name="top_laberinto_timing_summary_physopted.rpt"/>
-  <File Type="ROUTE-ERROR-DCP" Name="top_laberinto_routed_error.dcp"/>
-  <File Type="ROUTE-DCP" Name="top_laberinto_routed.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="top_laberinto_routed_bb.dcp"/>
-  <File Type="ROUTE-DRC" Name="top_laberinto_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-PB" Name="top_laberinto_drc_routed.pb"/>
-  <File Type="ROUTE-DRC-RPX" Name="top_laberinto_drc_routed.rpx"/>
-  <File Type="ROUTE-METHODOLOGY-DRC" Name="top_laberinto_methodology_drc_routed.rpt"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="top_laberinto_methodology_drc_routed.rpx"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="top_laberinto_methodology_drc_routed.pb"/>
-  <File Type="ROUTE-RQS-PB" Name="top_laberinto_rqs_routed.pb"/>
-  <File Type="ROUTE-STATUS" Name="top_laberinto_route_status.rpt"/>
-  <File Type="ROUTE-STATUS-PB" Name="top_laberinto_route_status.pb"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="top_laberinto_timing_summary_routed.rpt"/>
-  <File Type="ROUTE-TIMING-PB" Name="top_laberinto_timing_summary_routed.pb"/>
-  <File Type="ROUTE-TIMING-RPX" Name="top_laberinto_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-SIMILARITY" Name="top_laberinto_incremental_reuse_routed.rpt"/>
-  <File Type="ROUTE-CLK" Name="top_laberinto_clock_utilization_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW" Name="top_laberinto_bus_skew_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW-PB" Name="top_laberinto_bus_skew_routed.pb"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="top_laberinto_bus_skew_routed.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-DCP" Name="top_laberinto_postroute_physopt.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="top_laberinto_postroute_physopt_bb.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="top_laberinto_timing_summary_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="top_laberinto_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="top_laberinto_timing_summary_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="top_laberinto_bus_skew_postroute_physopted.rpt"/>
-  <File Type="BG-BIT" Name="top_laberinto.bit"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="top_laberinto_bus_skew_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="top_laberinto_bus_skew_postroute_physopted.rpx"/>
-  <File Type="BITSTR-NKY" Name="top_laberinto.nky"/>
-  <File Type="BITSTR-BMM" Name="top_laberinto_bd.bmm"/>
-  <File Type="PDI-FILE" Name="top_laberinto.pdi"/>
-  <File Type="BOOT-PDI-FILE" Name="top_laberinto_boot.pdi"/>
-  <File Type="PL-PDI-FILE" Name="top_laberinto_pld.pdi"/>
-  <File Type="RCFI_FILE" Name="top_laberinto.rcfi"/>
-  <File Type="CFI_FILE" Name="top_laberinto.cfi"/>
-  <File Type="RNPI_FILE" Name="top_laberinto.rnpi"/>
-  <File Type="NPI_FILE" Name="top_laberinto.npi"/>
-  <File Type="RBD_FILE" Name="top_laberinto.rbd"/>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1796382516">
+  <File Type="ROUTE-PWR" Name="top_test_joystick_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="top_test_joystick.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="top_test_joystick_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="top_test_joystick_reports.tcl"/>
+  <File Type="BITSTR-MSK" Name="top_test_joystick.msk"/>
+  <File Type="ROUTE-CLK" Name="top_test_joystick_clock_utilization_routed.rpt"/>
+  <File Type="RDI-RDI" Name="top_test_joystick.vdi"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="top_test_joystick_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="top_test_joystick.bit"/>
+  <File Type="BG-DRC" Name="top_test_joystick.drc"/>
+  <File Type="BG-BGN" Name="top_test_joystick.bgn"/>
+  <File Type="BG-BIN" Name="top_test_joystick.bin"/>
+  <File Type="BITSTR-RBT" Name="top_test_joystick.rbt"/>
+  <File Type="BITSTR-NKY" Name="top_test_joystick.nky"/>
+  <File Type="BITSTR-BMM" Name="top_test_joystick_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="top_test_joystick.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="top_test_joystick_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-SYSDEF" Name="top_test_joystick.sysdef"/>
   <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
-  <File Type="BITSTR-LTX" Name="top_laberinto.ltx"/>
-  <File Type="BITSTR-SYSDEF" Name="top_laberinto.sysdef"/>
-  <File Type="BG-BGN" Name="top_laberinto.bgn"/>
-  <File Type="BG-DRC" Name="top_laberinto.drc"/>
-  <File Type="RDI-RDI" Name="top_laberinto.vdi"/>
+  <File Type="BITSTR-LTX" Name="top_test_joystick.ltx"/>
   <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
-  <File Type="ROUTE-RQS" Name="top_laberinto_routed.rqs"/>
-  <File Type="POSTROUTE-PHYSOPT-RQS" Name="top_laberinto_postroute_physopted.rqs"/>
+  <File Type="OPT-DRC" Name="top_test_joystick_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="top_test_joystick.hwdef"/>
+  <File Type="PLACE-IO" Name="top_test_joystick_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="top_test_joystick_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="top_test_joystick_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="top_test_joystick_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="top_test_joystick_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DRC" Name="top_test_joystick_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="top_test_joystick_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="top_test_joystick_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="top_test_joystick_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="top_test_joystick_route_status.pb"/>
+  <File Type="ROUTE-DCP" Name="top_test_joystick_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="top_test_joystick_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="top_test_joystick_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="top_test_joystick_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="top_test_joystick_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="top_test_joystick_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="top_test_joystick_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="top_test_joystick_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="top_test_joystick_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="top_test_joystick_bus_skew_routed.rpx"/>
+  <File Type="OPT-DCP" Name="top_test_joystick_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="top_test_joystick_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="top_test_joystick_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="top_test_joystick_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="top_test_joystick_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="top_test_joystick_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="top_test_joystick_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="top_test_joystick_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="top_test_joystick_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="top_test_joystick_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="top_test_joystick_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="top_test_joystick_bus_skew_postroute_physopted.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="top_test_joystick_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="top_test_joystick_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="top_test_joystick_methodology_drc_routed.rpx"/>
+  <File Type="PDI-FILE" Name="top_test_joystick.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="top_test_joystick_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="top_test_joystick_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="top_test_joystick.rcfi"/>
+  <File Type="CFI_FILE" Name="top_test_joystick.cfi"/>
+  <File Type="RNPI_FILE" Name="top_test_joystick.rnpi"/>
+  <File Type="NPI_FILE" Name="top_test_joystick.npi"/>
+  <File Type="RBD_FILE" Name="top_test_joystick.rbd"/>
+  <File Type="ROUTE-RQS" Name="top_test_joystick_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="top_test_joystick_postroute_physopted.rqs"/>
   <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/Sincronizador.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/acond_eje.vhd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -98,7 +90,37 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/sources_1/new/bin2bcd.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/detector_flanco.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/xadc_joystick.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/joystick.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uart_tx.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/monitor_joystick.vhd">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -110,27 +132,34 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PSRCDIR/sources_1/new/top_test_joystick.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/servo_pwm.vhd">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
     <File Path="$PSRCDIR/sources_1/new/top_laberinto.vhd">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="top_laberinto"/>
-      <Option Name="TopAutoSet" Val="TRUE"/>
+      <Option Name="TopModule" Val="top_test_joystick"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
     <Filter Type="Constrs"/>
-    <File Path="$PPRDIR/../../../Escritorio/4º Ing EIA/Sistemas electrónicos digitales/Laboratorio/Nexys-4-DDR-Master.xdc">
+    <File Path="$PSRCDIR/constrs_1/new/test_joystick.xdc">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -165,5 +194,6 @@
     <Step Id="route_design"/>
     <Step Id="post_route_phys_opt_design"/>
     <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
   </Strategy>
 </GenRun>
