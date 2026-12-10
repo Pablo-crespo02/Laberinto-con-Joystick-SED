@@ -1,0 +1,7 @@
++====================+===================+=======================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                   |
++====================+===================+=======================================+
+| sys_clk_pin        | sys_clk_pin       | gen_adaptador[0].s_indice_reg[0][0]/D |
+| sys_clk_pin        | sys_clk_pin       | gen_adaptador[1].s_indice_reg[1][0]/D |
+| sys_clk_pin        | sys_clk_pin       | gen_adaptador[1].s_indice_reg[1][4]/D |
++--------------------+-------------------+---------------------------------------+

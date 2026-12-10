@@ -3,11 +3,11 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Fri Dec  4 12:09:42 2026
-# Process ID: 26172
+# Start of session at: Thu Dec 10 12:52:50 2026
+# Process ID: 27092
 # Current directory: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1
-# Command line: vivado.exe -log top_test_joystick.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_test_joystick.tcl -notrace
-# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1/top_test_joystick.vdi
+# Command line: vivado.exe -log top_joystick_servos.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_joystick_servos.tcl -notrace
+# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1/top_joystick_servos.vdi
 # Journal file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/impl_1\vivado.jou
 # Running On        :DESKTOP-7QV5R7V
 # Platform          :Windows Server 2016 or Windows 10
@@ -19,6 +19,6 @@
 # Host memory       :16935 MB
 # Swap memory       :9126 MB
 # Total Virtual     :26062 MB
-# Available Virtual :10907 MB
+# Available Virtual :12272 MB
 #-----------------------------------------------------------
-source top_test_joystick.tcl -notrace
+source top_joystick_servos.tcl -notrace
