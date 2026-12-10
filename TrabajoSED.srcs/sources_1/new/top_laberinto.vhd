@@ -94,14 +94,17 @@ begin
 
   -- v0.2: Servos. Cada grupo de 8 switches es la posición de un servo
   u_servo_x : entity work.servo_pwm
-    generic map (PERIODO => SERVO_PERIODO, PULSO_MIN => SERVO_PULSO_MIN, PASO => SERVO_PASO)
+    --generic map (PERIODO => SERVO_PERIODO, PULSO_MIN => SERVO_PULSO_MIN, PASO => SERVO_PASO) --(servo)
+    generic map (PERIODO => SERVO_PERIODO, PULSO_MIN => 10000, PASO => 7800) --probar LED
     port map (
       clk     => CLK100MHZ,
       reset   => s_reset,
       pos     => unsigned(s_sw_sync(7 downto 0)),
-      pwm_out => SERVO_X
+     -- pwm_out => open --(prueba, salida del servo desconectada)
+      pwm_out => SERVO_X --(real servo)
     );
-
+ --SERVO_X <= SW(0);                -- PRUEBA: JB1 = switch de más a la derecha
+ 
   u_servo_y : entity work.servo_pwm
     generic map (PERIODO => SERVO_PERIODO, PULSO_MIN => SERVO_PULSO_MIN, PASO => SERVO_PASO)
     port map (
