@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Thu Dec 10 12:54:30 2026
-| Host         : DESKTOP-7QV5R7V running 64-bit major release  (build 9200)
+| Date         : Fri Dec 11 13:21:12 2026
+| Host         : Pablo running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file top_joystick_servos_control_sets_placed.rpt
 | Design       : top_joystick_servos
 | Device       : xc7a100t
@@ -23,11 +23,11 @@ Table of Contents
 +----------------------------------------------------------+-------+
 |                          Status                          | Count |
 +----------------------------------------------------------+-------+
-| Total control sets                                       |    50 |
-|    Minimum number of control sets                        |    50 |
+| Total control sets                                       |    51 |
+|    Minimum number of control sets                        |    51 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |   210 |
+| Unused register locations in slices containing registers |   217 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -39,15 +39,15 @@ Table of Contents
 +--------------------+-------+
 |       Fanout       | Count |
 +--------------------+-------+
-| Total control sets |    50 |
+| Total control sets |    51 |
 | >= 0 to < 4        |     0 |
 | >= 4 to < 6        |    22 |
 | >= 6 to < 8        |     3 |
 | >= 8 to < 10       |     3 |
 | >= 10 to < 12      |     1 |
-| >= 12 to < 14      |     7 |
+| >= 12 to < 14      |     6 |
 | >= 14 to < 16      |     0 |
-| >= 16              |    14 |
+| >= 16              |    16 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -58,12 +58,12 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |              31 |           20 |
+| No           | No                    | No                     |              30 |           21 |
 | No           | No                    | Yes                    |               0 |            0 |
-| No           | Yes                   | No                     |              98 |           30 |
-| Yes          | No                    | No                     |             214 |           78 |
+| No           | Yes                   | No                     |             124 |           40 |
+| Yes          | No                    | No                     |             214 |           82 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |             199 |           75 |
+| Yes          | Yes                   | No                     |             199 |           77 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -73,56 +73,57 @@ Table of Contents
 +----------------------+------------------------------------------------------------+--------------------------------------+------------------+----------------+--------------+
 |     Clock Signal     |                        Enable Signal                       |           Set/Reset Signal           | Slice Load Count | Bel Load Count | Bels / Slice |
 +----------------------+------------------------------------------------------------+--------------------------------------+------------------+----------------+--------------+
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_c                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_u                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_y/s_v1_reg_n_0                          |                                      |                2 |              4 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_x/s_v1                                  |                                      |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_u                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_u                           | u_sync_reset/s_reset                 |                3 |              4 |         1.33 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_c                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_m                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_u                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_c                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_u                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_c                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_u                           | u_sync_reset/s_reset                 |                2 |              4 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_c                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_x/s_v1                                  |                                      |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_y/s_v1_reg_n_0                          |                                      |                2 |              4 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_u                           | u_sync_reset/s_reset                 |                3 |              4 |         1.33 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_m                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_c                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_d                           | u_sync_reset/s_reset                 |                1 |              4 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_u                           | u_sync_reset/s_reset                 |                3 |              4 |         1.33 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/FSM_onehot_s_estado_reg[3][0] | u_sync_reset/s_reset                 |                2 |              5 |         2.50 |
 |  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/DEN                                      |                                      |                2 |              5 |         2.50 |
+|  CLK100MHZ_IBUF_BUFG | u_presc_1khz/E[0]                                          | u_debo_joy/s_cuenta[4]_i_1_n_0       |                2 |              5 |         2.50 |
 |  CLK100MHZ_IBUF_BUFG | u_presc_1khz/E[0]                                          | u_debo_btnu/s_cuenta[4]_i_1__0_n_0   |                1 |              5 |         5.00 |
-|  CLK100MHZ_IBUF_BUFG | u_presc_1khz/E[0]                                          | u_debo_joy/s_cuenta[4]_i_1_n_0       |                1 |              5 |         5.00 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/E[0]                          | u_sync_reset/s_reset                 |                2 |              6 |         3.00 |
 |  CLK100MHZ_IBUF_BUFG | u_trad_x/s_ancho_v_1                                       | u_trad_x/plusOp_3                    |                4 |              7 |         1.75 |
 |  CLK100MHZ_IBUF_BUFG | u_trad_y/s_ancho_v_0                                       | u_trad_y/plusOp__0_1                 |                3 |              7 |         2.33 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_x/s_v1                                  | u_joystick/u_acond_x/s_pos_n_0       |                4 |              9 |         2.25 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_y/s_v1_reg_n_0                          | u_joystick/u_acond_y/s_pos_n_0       |                4 |              9 |         2.25 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/u_uart/s_trama[8]_i_1_n_0                        |                                      |                7 |              9 |         1.29 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_x/s_v1                                  | u_joystick/u_acond_x/s_pos_n_0       |                4 |              9 |         2.25 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_acond_y/s_v1_reg_n_0                          | u_joystick/u_acond_y/s_pos_n_0       |                3 |              9 |         3.00 |
 |  CLK100MHZ_IBUF_BUFG | u_monitor/u_uart/s_tx_ocup                                 | u_monitor/u_uart/s_cuenta[9]_i_1_n_0 |                4 |             10 |         2.50 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/s_y[11]_i_1_n_0                          |                                      |                5 |             12 |         2.40 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_resto_0                     | u_sync_reset/s_reset                 |                6 |             12 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_resto                       | u_sync_reset/s_reset                 |                5 |             12 |         2.40 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_resto                       | u_sync_reset/s_reset                 |                5 |             12 |         2.40 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_resto                       | u_sync_reset/s_reset                 |                6 |             12 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG |                                                            | u_sync_reset/s_reset                 |                6 |             12 |         2.00 |
 |  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/s_x[11]_i_1_n_0                          |                                      |                5 |             12 |         2.40 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[3].u_conv/s_resto                       | u_sync_reset/s_reset                 |                7 |             12 |         1.71 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/s_y[11]_i_1_n_0                          |                                      |                8 |             12 |         1.50 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[0].u_conv/s_resto_0                     | u_sync_reset/s_reset                 |                4 |             12 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[1].u_conv/s_resto                       | u_sync_reset/s_reset                 |                7 |             12 |         1.71 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/gen_conv[2].u_conv/s_resto                       | u_sync_reset/s_reset                 |                5 |             12 |         2.40 |
 |  CLK100MHZ_IBUF_BUFG |                                                            | u_presc_1khz/s_tick                  |                5 |             17 |         3.40 |
 |  CLK100MHZ_IBUF_BUFG | gen_pwm[1].u_servo/s_ancho                                 |                                      |                6 |             18 |         3.00 |
-|  CLK100MHZ_IBUF_BUFG | u_trad_x/s_v1                                              |                                      |                8 |             18 |         2.25 |
-|  CLK100MHZ_IBUF_BUFG | u_trad_y/s_v1                                              |                                      |                8 |             18 |         2.25 |
 |  CLK100MHZ_IBUF_BUFG | gen_pwm[0].u_servo/s_ancho                                 |                                      |                6 |             18 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG | u_trad_y/s_v1                                              |                                      |               10 |             18 |         1.80 |
+|  CLK100MHZ_IBUF_BUFG | u_trad_x/s_v1                                              |                                      |                8 |             18 |         2.25 |
+|  CLK100MHZ_IBUF_BUFG |                                                            | u_sync_reset/s_reset                 |               11 |             19 |         1.73 |
+|  CLK100MHZ_IBUF_BUFG |                                                            | u_sensor_ir/s_cuenta[0]_i_1_n_0      |                5 |             19 |         3.80 |
 |  CLK100MHZ_IBUF_BUFG |                                                            | gen_pwm[0].u_servo/s_ancho           |                6 |             21 |         3.50 |
-|  CLK100MHZ_IBUF_BUFG | sel                                                        |                                      |                6 |             21 |         3.50 |
 |  CLK100MHZ_IBUF_BUFG |                                                            | gen_pwm[1].u_servo/s_ancho           |                6 |             21 |         3.50 |
-|  CLK100MHZ_IBUF_BUFG | u_monitor/s_cuenta                                         | u_sync_reset/s_reset                 |                6 |             24 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/s_yv_reg_0[0]                            |                                      |                8 |             25 |         3.12 |
+|  CLK100MHZ_IBUF_BUFG | sel                                                        |                                      |                6 |             21 |         3.50 |
+|  CLK100MHZ_IBUF_BUFG | u_monitor/s_cuenta                                         | u_sync_reset/s_reset                 |                7 |             24 |         3.43 |
 |  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/E[0]                                     |                                      |                7 |             25 |         3.57 |
+|  CLK100MHZ_IBUF_BUFG | u_joystick/u_xadc/s_yv_reg_0[0]                            |                                      |                7 |             25 |         3.57 |
 |  CLK100MHZ_IBUF_BUFG | u_flanco_joy/E[0]                                          |                                      |                7 |             25 |         3.57 |
 |  CLK100MHZ_IBUF_BUFG |                                                            | u_presc_1hz/s_tick_0                 |                7 |             27 |         3.86 |
-|  CLK100MHZ_IBUF_BUFG |                                                            |                                      |               20 |             31 |         1.55 |
+|  CLK100MHZ_IBUF_BUFG |                                                            |                                      |               21 |             30 |         1.43 |
 +----------------------+------------------------------------------------------------+--------------------------------------+------------------+----------------+--------------+
 
 

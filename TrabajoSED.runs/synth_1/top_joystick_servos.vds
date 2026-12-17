@@ -3,28 +3,28 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Thu Dec 10 12:51:09 2026
-# Process ID: 6672
-# Current directory: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/synth_1
+# Start of session at: Fri Dec 11 13:18:57 2026
+# Process ID: 21960
+# Current directory: C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.runs/synth_1
 # Command line: vivado.exe -log top_joystick_servos.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_joystick_servos.tcl
-# Log file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/synth_1/top_joystick_servos.vds
-# Journal file: C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/synth_1\vivado.jou
-# Running On        :DESKTOP-7QV5R7V
+# Log file: C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.runs/synth_1/top_joystick_servos.vds
+# Journal file: C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.runs/synth_1\vivado.jou
+# Running On        :Pablo
 # Platform          :Windows Server 2016 or Windows 10
-# Operating System  :26300
-# Processor Detail  :Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
-# CPU Frequency     :1498 MHz
-# CPU Physical cores:4
-# CPU Logical cores :8
-# Host memory       :16935 MB
-# Swap memory       :9126 MB
-# Total Virtual     :26062 MB
-# Available Virtual :12153 MB
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen 5 5500U with Radeon Graphics         
+# CPU Frequency     :2096 MHz
+# CPU Physical cores:6
+# CPU Logical cores :12
+# Host memory       :16473 MB
+# Swap memory       :6979 MB
+# Total Virtual     :23452 MB
+# Available Virtual :9887 MB
 #-----------------------------------------------------------
 source top_joystick_servos.tcl -notrace
-create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 503.676 ; gain = 197.656
-Command: read_checkpoint -auto_incremental -incremental C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp for incremental synthesis
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 491.641 ; gain = 199.840
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top top_joystick_servos -part xc7a100tcsg324-1
 Starting synth_design
@@ -32,32 +32,34 @@ Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
 INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 10188
+INFO: [Synth 8-7075] Helper process launched with PID 16220
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1375.164 ; gain = 447.836
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1367.812 ; gain = 450.250
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'top_joystick_servos' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd:69]
-INFO: [Synth 8-638] synthesizing module 'sincronizador' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd:13]
-INFO: [Synth 8-256] done synthesizing module 'sincronizador' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd:13]
-INFO: [Synth 8-638] synthesizing module 'prescaler' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'top_joystick_servos' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'sincronizador' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'sincronizador' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd:13]
+INFO: [Synth 8-638] synthesizing module 'prescaler' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
 	Parameter DIVISOR bound to: 100000 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'prescaler' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
-INFO: [Synth 8-638] synthesizing module 'prescaler__parameterized0' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'prescaler' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'prescaler__parameterized0' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
 	Parameter DIVISOR bound to: 100000000 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'prescaler__parameterized0' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
-INFO: [Synth 8-638] synthesizing module 'antirrebote' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'prescaler__parameterized0' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd:15]
+INFO: [Synth 8-638] synthesizing module 'antirrebote' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd:20]
 	Parameter ESTABLE_MS bound to: 20 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'antirrebote' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd:20]
-INFO: [Synth 8-638] synthesizing module 'detector_flanco' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd:13]
-INFO: [Synth 8-256] done synthesizing module 'detector_flanco' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd:13]
-INFO: [Synth 8-638] synthesizing module 'joystick' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/joystick.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'antirrebote' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'detector_flanco' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'detector_flanco' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd:13]
+INFO: [Synth 8-638] synthesizing module 'joystick' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/joystick.vhd:37]
 	Parameter CENTRO_INI bound to: 2048 - type: integer 
 	Parameter ZONA_MUERTA bound to: 40 - type: integer 
 	Parameter LIMITE bound to: 1800 - type: integer 
 	Parameter SIM_FILE bound to: joystick_xadc_estimulo.txt - type: string 
-INFO: [Synth 8-638] synthesizing module 'xadc_joystick' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'xadc_joystick' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:43]
 	Parameter SIM_FILE bound to: joystick_xadc_estimulo.txt - type: string 
 	Parameter INIT_40 bound to: 16'b0001000000000000 
 	Parameter INIT_41 bound to: 16'b0010000110101111 
@@ -72,90 +74,86 @@ INFO: [Synth 8-638] synthesizing module 'xadc_joystick' [C:/Users/javie/Document
 	Parameter INIT_4F bound to: 16'b0000010000001000 
 	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
 	Parameter SIM_MONITOR_FILE bound to: joystick_xadc_estimulo.txt - type: string 
-INFO: [Synth 8-113] binding component instance 'u_xadc' to cell 'XADC' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:74]
-INFO: [Synth 8-256] done synthesizing module 'xadc_joystick' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:43]
-INFO: [Synth 8-638] synthesizing module 'acond_eje' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd:44]
+INFO: [Synth 8-113] binding component instance 'u_xadc' to cell 'XADC' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:74]
+INFO: [Synth 8-256] done synthesizing module 'xadc_joystick' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'acond_eje' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd:44]
 	Parameter CENTRO_INI bound to: 2048 - type: integer 
 	Parameter ZONA_MUERTA bound to: 40 - type: integer 
 	Parameter LIMITE bound to: 1800 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'acond_eje' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd:44]
-INFO: [Synth 8-256] done synthesizing module 'joystick' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/joystick.vhd:37]
-INFO: [Synth 8-638] synthesizing module 'traduccion' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd:44]
+INFO: [Synth 8-256] done synthesizing module 'acond_eje' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd:44]
+INFO: [Synth 8-256] done synthesizing module 'joystick' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/joystick.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'traduccion' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd:44]
 	Parameter LIMITE bound to: 1800 - type: integer 
 	Parameter CENTRO_PULSO bound to: 150000 - type: integer 
 	Parameter DESVIO_MAX bound to: 25000 - type: integer 
 	Parameter INVERTIR bound to: 0 - type: bool 
-INFO: [Synth 8-256] done synthesizing module 'traduccion' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd:44]
-INFO: [Synth 8-638] synthesizing module 'servo_pwm' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'traduccion' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd:44]
+INFO: [Synth 8-638] synthesizing module 'servo_pwm' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd:19]
 	Parameter PERIODO bound to: 2000000 - type: integer 
 	Parameter PULSO_MIN bound to: 124981 - type: integer 
 	Parameter PASO bound to: 197 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'servo_pwm' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd:19]
-INFO: [Synth 8-638] synthesizing module 'monitor_joystick' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'servo_pwm' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd:19]
+INFO: [Synth 8-638] synthesizing module 'sensor_ir' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/sensor_ir.vhd:18]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter FILTRO_MS bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'sensor_ir' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/sensor_ir.vhd:18]
+INFO: [Synth 8-638] synthesizing module 'monitor_joystick' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd:37]
 	Parameter PERIODO_ENVIO bound to: 10000000 - type: integer 
-INFO: [Synth 8-638] synthesizing module 'bin2bcd' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd:31]
-INFO: [Synth 8-256] done synthesizing module 'bin2bcd' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd:31]
-INFO: [Synth 8-638] synthesizing module 'uart_tx' [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd:28]
+INFO: [Synth 8-638] synthesizing module 'bin2bcd' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'bin2bcd' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd:31]
+INFO: [Synth 8-638] synthesizing module 'uart_tx' [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd:28]
 	Parameter CLK_FREQ bound to: 100000000 - type: integer 
 	Parameter BAUD bound to: 115200 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'uart_tx' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd:28]
-INFO: [Synth 8-256] done synthesizing module 'monitor_joystick' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd:37]
-INFO: [Synth 8-256] done synthesizing module 'top_joystick_servos' (0#1) [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'uart_tx' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'monitor_joystick' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'top_joystick_servos' (0#1) [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd:75]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1489.836 ; gain = 562.508
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1482.988 ; gain = 565.426
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1489.836 ; gain = 562.508
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1482.988 ; gain = 565.426
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1489.836 ; gain = 562.508
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1482.988 ; gain = 565.426
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1489.836 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1482.988 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]
-Finished Parsing XDC File [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_joystick_servos_propImpl.xdc].
+Parsing XDC File [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]
+Finished Parsing XDC File [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_joystick_servos_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_joystick_servos_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1590.648 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1578.789 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1590.648 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1578.789 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1590.648 ; gain = 663.320
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Start Preparing Guide Design
----------------------------------------------------------------------------------
-CRITICAL WARNING: [Synth 8-6895] The reference checkpoint C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
----------------------------------------------------------------------------------
-Finished Doing Graph Differ : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1590.648 ; gain = 663.320
----------------------------------------------------------------------------------
----------------------------------------------------------------------------------
-Finished Preparing Guide Design : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 's_estado_reg' in module 'bin2bcd'
 INFO: [Synth 8-802] inferred FSM for state register 's_estado_reg' in module 'monitor_joystick'
@@ -179,18 +177,8 @@ INFO: [Synth 8-3354] encoded FSM with state register 's_estado_reg' using encodi
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 's_estado_reg' using encoding 'one-hot' in module 'monitor_joystick'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
-
-
-Incremental Synthesis Report Summary:
-
-1. Incremental synthesis run: no
-
-   Reason for not running incremental synthesis : 
-
-
-INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -219,7 +207,7 @@ Detailed RTL Component Info :
 	                6 Bit    Registers := 1     
 	                5 Bit    Registers := 3     
 	                4 Bit    Registers := 17    
-	                1 Bit    Registers := 30    
+	                1 Bit    Registers := 36    
 +---Muxes : 
 	   2 Input   13 Bit        Muxes := 12    
 	   3 Input   13 Bit        Muxes := 2     
@@ -240,7 +228,7 @@ Detailed RTL Component Info :
 	   4 Input    2 Bit        Muxes := 4     
 	   5 Input    2 Bit        Muxes := 2     
 	   2 Input    2 Bit        Muxes := 2     
-	   2 Input    1 Bit        Muxes := 21    
+	   2 Input    1 Bit        Muxes := 22    
 	   4 Input    1 Bit        Muxes := 24    
 	   5 Input    1 Bit        Muxes := 2     
 ---------------------------------------------------------------------------------
@@ -274,7 +262,7 @@ DSP Report: Generating DSP plusOp, operation Mode is: (C:0x80000)+A*(B:0x14cb).
 DSP Report: operator plusOp is absorbed into DSP plusOp.
 DSP Report: operator L is absorbed into DSP plusOp.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
  Sort Area is  plusOp_0 : 0 0 : 1463 1463 : Used 1 time 0
  Sort Area is  plusOp_2 : 0 0 : 1463 1463 : Used 1 time 0
@@ -302,19 +290,19 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:48 ; elapsed = 00:00:51 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -332,37 +320,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished IO Insertion : Time (s): cpu = 00:00:38 ; elapsed = 00:00:40 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:56 ; elapsed = 00:00:59 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:38 ; elapsed = 00:00:40 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:57 ; elapsed = 00:00:59 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:38 ; elapsed = 00:00:40 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:57 ; elapsed = 00:00:59 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:38 ; elapsed = 00:00:40 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -390,43 +378,42 @@ Report Cell Usage:
 |      |Cell    |Count |
 +------+--------+------+
 |1     |BUFG    |     1|
-|2     |CARRY4  |   170|
+|2     |CARRY4  |   175|
 |3     |DSP48E1 |     4|
-|5     |LUT1    |   204|
-|6     |LUT2    |   231|
+|5     |LUT1    |   206|
+|6     |LUT2    |   234|
 |7     |LUT3    |    79|
-|8     |LUT4    |   118|
-|9     |LUT5    |   118|
-|10    |LUT6    |   240|
+|8     |LUT4    |   119|
+|9     |LUT5    |   117|
+|10    |LUT6    |   245|
 |11    |XADC    |     1|
-|12    |FDRE    |   532|
+|12    |FDRE    |   557|
 |13    |FDSE    |    10|
-|14    |IBUF    |     8|
-|15    |OBUF    |     6|
+|14    |IBUF    |     9|
+|15    |OBUF    |     7|
 +------+--------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1578.789 ; gain = 661.227
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 1 critical warnings and 1 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:00:56 . Memory (MB): peak = 1590.648 ; gain = 562.508
-Synthesis Optimization Complete : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 1590.648 ; gain = 663.320
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:00:38 . Memory (MB): peak = 1578.789 ; gain = 565.426
+Synthesis Optimization Complete : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1578.789 ; gain = 661.227
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 1590.648 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 175 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1578.789 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 180 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1590.648 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1578.789 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete | Checksum: 30961157
+Synth Design complete | Checksum: 2641f452
 INFO: [Common 17-83] Releasing license: Synthesis
-54 Infos, 1 Warnings, 1 Critical Warnings and 0 Errors encountered.
+59 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:06 ; elapsed = 00:01:12 . Memory (MB): peak = 1590.648 ; gain = 1079.234
-INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1590.648 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/synth_1/top_joystick_servos.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:45 ; elapsed = 00:00:59 . Memory (MB): peak = 1578.789 ; gain = 1078.535
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1578.789 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.runs/synth_1/top_joystick_servos.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file top_joystick_servos_utilization_synth.rpt -pb top_joystick_servos_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 12:52:42 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 11 13:20:11 2026...

@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.runs/synth_1/top_joystick_servos.tcl"
+  variable script "C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.runs/synth_1/top_joystick_servos.tcl"
   variable category "vivado_synth"
 }
 
@@ -62,30 +62,31 @@ create_project -in_memory -part xc7a100tcsg324-1
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
-set_property webtalk.parent_dir C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.cache/wt [current_project]
-set_property parent.project_path C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.xpr [current_project]
+set_property webtalk.parent_dir {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.cache/wt} [current_project]
+set_property parent.project_path {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property board_part_repo_paths {C:/Users/javie/AppData/Roaming/Xilinx/Vivado/2024.1/xhub/board_store/xilinx_board_store} [current_project]
+set_property board_part_repo_paths {C:/Users/thefr/AppData/Roaming/Xilinx/Vivado/2024.1/xhub/board_store/xilinx_board_store} [current_project]
 set_property board_part digilentinc.com:nexys4_ddr:part0:1.1 [current_project]
-set_property ip_output_repo c:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.cache/ip [current_project]
+set_property ip_output_repo {c:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/joystick.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd
-  C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/Sincronizador.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/acond_eje.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/antirrebote.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/bin2bcd.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/detector_flanco.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/xadc_joystick.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/joystick.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/uart_tx.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/monitor_joystick.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/prescaler.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/sensor_ir.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/servo_pwm.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/traduccion.vhd}
+  {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/sources_1/new/top_joystick_servos.vhd}
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -96,12 +97,12 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc
-set_property used_in_implementation false [get_files C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc]
+read_xdc {{C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc}}
+set_property used_in_implementation false [get_files {{C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/constrs_1/new/joystick_servos.xdc}}]
 
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental C:/Users/javie/Documents/GitHub/Laberinto-con-Joystick-SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp
+read_checkpoint -auto_incremental -incremental {C:/Users/thefr/OneDrive/Documentos/GitHub/Laberinto con Joystick SED/TrabajoSED.srcs/utils_1/imports/synth_1/top_laberinto.dcp}
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

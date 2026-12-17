@@ -1,11 +1,14 @@
--- Top: JOYSTICK -> TRADUCCION -> PWM -> SERVOS (un servo por eje).
+-- Top: JOYSTICK -> TRADUCCION -> PWM -> SERVOS (un servo por eje) + CONTROL META.
 --
 --   JXADC --> joystick --> pos_x --> traduccion --> adaptador --> servo_pwm --> SERVO_X
 --             (XADC +      pos_y --> traduccion --> adaptador --> servo_pwm --> SERVO_Y
 --              acond.)
 --
--- No modifica ningun fichero previo: reutiliza joystick, traduccion, servo_pwm,
--- monitor_joystick, sincronizador, antirrebote, detector_flanco y prescaler.
+--   SENSOR_IR --> control_meta --> s_flag_pelota --> LED(3) (enclavado hasta reset)
+--                              --> s_timer_en    (listo para el temporizador)
+--
+-- Reutiliza joystick, traduccion, servo_pwm, monitor_joystick, control_meta,
+-- sincronizador, antirrebote, detector_flanco y prescaler.
 --
 -- ADAPTADOR (traduccion -> servo_pwm):
 --   'traduccion' da la anchura del pulso en ciclos (125 000..175 000 por defecto),
@@ -25,9 +28,10 @@
 -- Igual que en top_test_joystick:
 --   - Calibrar: boton del joystick o BTNU (con la palanca en reposo).
 --   - UART a 115200 baudios con los valores del joystick (10 lineas/s).
---   - LED(0) parpadea a 1 Hz, LED(1) boton pulsado, LED(2) cambia al calibrar.
---   - CPU_RESETN solo reinicia el envio por UART. Joystick, traduccion y servos
---     no tienen reset.
+--   - LED(0) parpadea a 1 Hz, LED(1) boton pulsado, LED(2) cambia al calibrar,
+--     LED(3) se enciende y queda enclavado cuando el sensor IR detecta la bola.
+--   - CPU_RESETN reinicia el envio por UART y el control de meta. Joystick,
+--     traduccion y servos no tienen reset.
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
@@ -43,6 +47,8 @@ entity top_joystick_servos is
     INVERTIR_X    : boolean  := false;       -- true si el servo X gira al reves
     INVERTIR_Y    : boolean  := false;       -- true si el servo Y gira al reves
     SERVO_PERIODO : positive := 2_000_000;   -- 20 ms
+    -- Control de meta (sensor IR)
+    IR_FILTRO_MS  : positive := 4;           -- filtro antirrebote IR (ms)
     -- Varios
     DIV_1KHZ      : positive := 100_000;
     DIV_1HZ       : positive := 100_000_000;
@@ -55,6 +61,7 @@ entity top_joystick_servos is
     CPU_RESETN   : in  std_logic;
     BTNU         : in  std_logic;
     JOY_SW       : in  std_logic;   -- activo a nivel bajo (pull-up)
+    SENSOR_IR    : in  std_logic;   -- Pmod JA pin 2, activo a nivel bajo
     vauxp3       : in  std_logic;
     vauxn3       : in  std_logic;
     vauxp10      : in  std_logic;
@@ -62,7 +69,7 @@ entity top_joystick_servos is
     UART_RXD_OUT : out std_logic;
     SERVO_X      : out std_logic;   -- Pmod JB pin 1
     SERVO_Y      : out std_logic;   -- Pmod JB pin 2
-    LED          : out std_logic_vector(2 downto 0)
+    LED          : out std_logic_vector(3 downto 0)
   );
 end entity top_joystick_servos;
 
@@ -75,7 +82,7 @@ architecture estructural of top_joystick_servos is
   constant BITS_DIV        : natural  := 20;
   constant M_DIV           : positive := (2**BITS_DIV + PASO_SERVO / 2) / PASO_SERVO;
 
-  -- Reset (solo monitor UART)
+  -- Reset (monitor UART y control de meta)
   signal s_reset_n_sync, s_reset : std_logic;
 
   -- Tiempos y boton de calibrar
@@ -101,17 +108,22 @@ architecture estructural of top_joystick_servos is
   signal s_cuenta_arranque : natural range 0 to SERVO_PERIODO - 1 := 0;
   signal s_habilitado      : std_logic := '0';
 
-  -- LEDs
-  signal s_led_1hz, s_led_cal : std_logic := '0';
+  -- Control de meta (sensor IR)
+  signal s_flag_pelota : std_logic;
+  signal s_timer_en    : std_logic;  -- se conectara al enable del temporizador
 
+  -- LEDs
+  signal s_led_1hz : std_logic := '0';
+  signal s_led_cal : std_logic := '0';
+  
+  
 begin
 
   assert PULSO_MIN_SERVO > 0 and 127 * PASO_SERVO >= DESVIO_MAX
     report "top_joystick_servos: configuracion de servos incorrecta" severity failure;
 
-  ---------------------------------------------------------------------------
+
   -- Reset, bases de tiempo y boton de calibrar (igual que top_test_joystick)
-  ---------------------------------------------------------------------------
   u_sync_reset : entity work.sincronizador
     port map (clk => CLK100MHZ, reset => '0', async_in => CPU_RESETN, sync_out => s_reset_n_sync);
   s_reset <= not s_reset_n_sync;
@@ -142,9 +154,8 @@ begin
 
   s_calibrar <= s_joy_p or s_btnu_p;
 
-  ---------------------------------------------------------------------------
-  -- 1 y 2. Conversion (XADC) + acondicionamiento
-  ---------------------------------------------------------------------------
+
+  -- Conversion (XADC) + acondicionamiento
   u_joystick : entity work.joystick
     generic map (CENTRO_INI => 2048, ZONA_MUERTA => ZONA_MUERTA, LIMITE => LIMITE,
                  SIM_FILE => SIM_FILE)
@@ -156,9 +167,8 @@ begin
       x_valido => s_x_valido, y_valido => s_y_valido
     );
 
-  ---------------------------------------------------------------------------
-  -- 3. Traduccion: posicion -> anchura de pulso (ciclos)
-  ---------------------------------------------------------------------------
+
+  -- Traduccion: posicion -> anchura de pulso (ciclos)
   u_trad_x : entity work.traduccion
     generic map (LIMITE => LIMITE, CENTRO_PULSO => CENTRO_PULSO,
                  DESVIO_MAX => DESVIO_MAX, INVERTIR => INVERTIR_X)
@@ -197,9 +207,7 @@ begin
     end process;
   end generate;
 
-  ---------------------------------------------------------------------------
-  -- 4. Generador PWM (vuestro servo_pwm, sin modificar)
-  ---------------------------------------------------------------------------
+  -- Generador PWM 
   gen_pwm : for i in 0 to 1 generate
     u_servo : entity work.servo_pwm
       generic map (PERIODO => SERVO_PERIODO, PULSO_MIN => PULSO_MIN_SERVO, PASO => PASO_SERVO)
@@ -223,9 +231,23 @@ begin
   SERVO_X <= s_pwm(0) and s_habilitado;
   SERVO_Y <= s_pwm(1) and s_habilitado;
 
-  ---------------------------------------------------------------------------
-  -- Monitor por UART (para seguir viendo los valores en el PC)
-  ---------------------------------------------------------------------------
+
+  --Control de meta (deteccion de paso de bola y enclavamiento de flags)
+  u_control_meta : entity work.control_meta
+    generic map (
+      IR_FILTRO_MS => IR_FILTRO_MS
+    )
+    port map (
+      clk         => CLK100MHZ,
+      reset       => s_reset,
+      tick_1khz   => s_tick_1khz,
+      sensor_ir   => SENSOR_IR,
+      flag_pelota => s_flag_pelota,
+      timer_en    => s_timer_en
+    );
+
+
+  -- Monitor por UART
   u_monitor : entity work.monitor_joystick
     generic map (PERIODO_ENVIO => PERIODO_ENVIO)
     port map (
@@ -234,9 +256,7 @@ begin
       tx => UART_RXD_OUT
     );
 
-  ---------------------------------------------------------------------------
   -- LEDs
-  ---------------------------------------------------------------------------
   process (CLK100MHZ)
   begin
     if rising_edge(CLK100MHZ) then
@@ -252,5 +272,6 @@ begin
   LED(0) <= s_led_1hz;
   LED(1) <= s_joy_filt or s_btnu_filt;
   LED(2) <= s_led_cal;
+  LED(3) <= s_flag_pelota;
 
 end architecture estructural;
